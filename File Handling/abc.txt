@@ -1,0 +1,11 @@
+Azure Data Engineering stack
+Data Engineer can be defined as a who Design,build,manage and maintain the data Architechure and Data Piplines for the data generate by the data science and data analyst team
+
+ngineered a suite of cloud-hosted microservices using REST APIs, Spring Boot, and AWS, providing scalability and ease of deployment via Docker and Kubernetes.
+
+Prioritized seamless hot deployment of releases/patches, leveraging cloud PaaS features, and contributed to knowledge transfer by mentoring new team members on key technologies.
+
+java is a high leveraging
+Oracle Cloud Infrastructure (OCI) · Grafana · Elastic Stack (ELK) · Gitlab · Big Data · Cloud Applications · Amazon Web Services (AWS) · Design Documents · Non-Functional Requirements 
+ Microservices · MongoDB · Spring Boot · REST API · DevOps · Apache Spark · ActiveMQ · Software Development · 
+ Java · Agile Methodologies · Low-Level Design · Apache Kafka · Internet of Things (IoT) · Scala · Kubernetes
